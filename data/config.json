@@ -1,0 +1,2046 @@
+{
+  "project": "物流配送系统",
+  "version": "1.0",
+  "vehicle": {
+    "id": "V01",
+    "capacity": 80,
+    "start_warehouse": "W01",
+    "start_time": "08:00"
+  },
+  "nodes": [
+    {
+      "id": "W01",
+      "name": "一号仓库",
+      "type": "warehouse",
+      "x": 60,
+      "y": 320
+    },
+    {
+      "id": "W02",
+      "name": "二号仓库",
+      "type": "warehouse",
+      "x": 840,
+      "y": 320
+    },
+    {
+      "id": "T01",
+      "name": "中转站1",
+      "type": "transfer",
+      "x": 210,
+      "y": 120
+    },
+    {
+      "id": "T02",
+      "name": "中转站2",
+      "type": "transfer",
+      "x": 450,
+      "y": 80
+    },
+    {
+      "id": "T03",
+      "name": "中转站3",
+      "type": "transfer",
+      "x": 690,
+      "y": 120
+    },
+    {
+      "id": "D01",
+      "name": "配送点01",
+      "type": "delivery",
+      "x": 120,
+      "y": 220
+    },
+    {
+      "id": "D02",
+      "name": "配送点02",
+      "type": "delivery",
+      "x": 270,
+      "y": 220
+    },
+    {
+      "id": "D03",
+      "name": "配送点03",
+      "type": "delivery",
+      "x": 420,
+      "y": 220
+    },
+    {
+      "id": "D04",
+      "name": "配送点04",
+      "type": "delivery",
+      "x": 570,
+      "y": 220
+    },
+    {
+      "id": "D05",
+      "name": "配送点05",
+      "type": "delivery",
+      "x": 720,
+      "y": 220
+    },
+    {
+      "id": "D06",
+      "name": "配送点06",
+      "type": "delivery",
+      "x": 120,
+      "y": 295
+    },
+    {
+      "id": "D07",
+      "name": "配送点07",
+      "type": "delivery",
+      "x": 270,
+      "y": 295
+    },
+    {
+      "id": "D08",
+      "name": "配送点08",
+      "type": "delivery",
+      "x": 420,
+      "y": 295
+    },
+    {
+      "id": "D09",
+      "name": "配送点09",
+      "type": "delivery",
+      "x": 570,
+      "y": 295
+    },
+    {
+      "id": "D10",
+      "name": "配送点10",
+      "type": "delivery",
+      "x": 720,
+      "y": 295
+    },
+    {
+      "id": "D11",
+      "name": "配送点11",
+      "type": "delivery",
+      "x": 120,
+      "y": 370
+    },
+    {
+      "id": "D12",
+      "name": "配送点12",
+      "type": "delivery",
+      "x": 270,
+      "y": 370
+    },
+    {
+      "id": "D13",
+      "name": "配送点13",
+      "type": "delivery",
+      "x": 420,
+      "y": 370
+    },
+    {
+      "id": "D14",
+      "name": "配送点14",
+      "type": "delivery",
+      "x": 570,
+      "y": 370
+    },
+    {
+      "id": "D15",
+      "name": "配送点15",
+      "type": "delivery",
+      "x": 720,
+      "y": 370
+    },
+    {
+      "id": "D16",
+      "name": "配送点16",
+      "type": "delivery",
+      "x": 120,
+      "y": 445
+    },
+    {
+      "id": "D17",
+      "name": "配送点17",
+      "type": "delivery",
+      "x": 270,
+      "y": 445
+    },
+    {
+      "id": "D18",
+      "name": "配送点18",
+      "type": "delivery",
+      "x": 420,
+      "y": 445
+    },
+    {
+      "id": "D19",
+      "name": "配送点19",
+      "type": "delivery",
+      "x": 570,
+      "y": 445
+    },
+    {
+      "id": "D20",
+      "name": "配送点20",
+      "type": "delivery",
+      "x": 720,
+      "y": 445
+    },
+    {
+      "id": "D21",
+      "name": "配送点21",
+      "type": "delivery",
+      "x": 120,
+      "y": 520
+    },
+    {
+      "id": "D22",
+      "name": "配送点22",
+      "type": "delivery",
+      "x": 270,
+      "y": 520
+    },
+    {
+      "id": "D23",
+      "name": "配送点23",
+      "type": "delivery",
+      "x": 420,
+      "y": 520
+    },
+    {
+      "id": "D24",
+      "name": "配送点24",
+      "type": "delivery",
+      "x": 570,
+      "y": 520
+    },
+    {
+      "id": "D25",
+      "name": "配送点25",
+      "type": "delivery",
+      "x": 720,
+      "y": 520
+    }
+  ],
+  "edges": [
+    {
+      "id": "E001",
+      "from": "W01",
+      "to": "W02",
+      "distance_km": 22.29,
+      "time_min": 53.0,
+      "cost_yuan": 61.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E002",
+      "from": "W02",
+      "to": "W01",
+      "distance_km": 22.29,
+      "time_min": 53.0,
+      "cost_yuan": 61.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E003",
+      "from": "W02",
+      "to": "T01",
+      "distance_km": 18.89,
+      "time_min": 45.6,
+      "cost_yuan": 52.1,
+      "status": "畅通"
+    },
+    {
+      "id": "E004",
+      "from": "T01",
+      "to": "W02",
+      "distance_km": 18.89,
+      "time_min": 45.6,
+      "cost_yuan": 52.1,
+      "status": "畅通"
+    },
+    {
+      "id": "E005",
+      "from": "T01",
+      "to": "T02",
+      "distance_km": 6.95,
+      "time_min": 19.3,
+      "cost_yuan": 21.1,
+      "status": "畅通"
+    },
+    {
+      "id": "E006",
+      "from": "T02",
+      "to": "T01",
+      "distance_km": 6.95,
+      "time_min": 19.3,
+      "cost_yuan": 21.1,
+      "status": "畅通"
+    },
+    {
+      "id": "E007",
+      "from": "T02",
+      "to": "T03",
+      "distance_km": 6.95,
+      "time_min": 19.3,
+      "cost_yuan": 21.1,
+      "status": "畅通"
+    },
+    {
+      "id": "E008",
+      "from": "T03",
+      "to": "T02",
+      "distance_km": 6.95,
+      "time_min": 19.3,
+      "cost_yuan": 21.1,
+      "status": "畅通"
+    },
+    {
+      "id": "E009",
+      "from": "T03",
+      "to": "D01",
+      "distance_km": 16.53,
+      "time_min": 40.4,
+      "cost_yuan": 46.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E010",
+      "from": "D01",
+      "to": "T03",
+      "distance_km": 16.53,
+      "time_min": 40.4,
+      "cost_yuan": 46.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E011",
+      "from": "D01",
+      "to": "D02",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E012",
+      "from": "D02",
+      "to": "D01",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E013",
+      "from": "D02",
+      "to": "D03",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E014",
+      "from": "D03",
+      "to": "D02",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E015",
+      "from": "D03",
+      "to": "D04",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E016",
+      "from": "D04",
+      "to": "D03",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E017",
+      "from": "D04",
+      "to": "D05",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E018",
+      "from": "D05",
+      "to": "D04",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E019",
+      "from": "D05",
+      "to": "D06",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E020",
+      "from": "D06",
+      "to": "D05",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E021",
+      "from": "D06",
+      "to": "D07",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E022",
+      "from": "D07",
+      "to": "D06",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E023",
+      "from": "D07",
+      "to": "D08",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E024",
+      "from": "D08",
+      "to": "D07",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E025",
+      "from": "D08",
+      "to": "D09",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E026",
+      "from": "D09",
+      "to": "D08",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E027",
+      "from": "D09",
+      "to": "D10",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E028",
+      "from": "D10",
+      "to": "D09",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E029",
+      "from": "D10",
+      "to": "D11",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E030",
+      "from": "D11",
+      "to": "D10",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E031",
+      "from": "D11",
+      "to": "D12",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E032",
+      "from": "D12",
+      "to": "D11",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E033",
+      "from": "D12",
+      "to": "D13",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E034",
+      "from": "D13",
+      "to": "D12",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E035",
+      "from": "D13",
+      "to": "D14",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E036",
+      "from": "D14",
+      "to": "D13",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E037",
+      "from": "D14",
+      "to": "D15",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E038",
+      "from": "D15",
+      "to": "D14",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E039",
+      "from": "D15",
+      "to": "D16",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E040",
+      "from": "D16",
+      "to": "D15",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E041",
+      "from": "D16",
+      "to": "D17",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E042",
+      "from": "D17",
+      "to": "D16",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E043",
+      "from": "D17",
+      "to": "D18",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E044",
+      "from": "D18",
+      "to": "D17",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E045",
+      "from": "D18",
+      "to": "D19",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E046",
+      "from": "D19",
+      "to": "D18",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E047",
+      "from": "D19",
+      "to": "D20",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E048",
+      "from": "D20",
+      "to": "D19",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E049",
+      "from": "D20",
+      "to": "D21",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E050",
+      "from": "D21",
+      "to": "D20",
+      "distance_km": 17.28,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E051",
+      "from": "D21",
+      "to": "D22",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E052",
+      "from": "D22",
+      "to": "D21",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E053",
+      "from": "D22",
+      "to": "D23",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E054",
+      "from": "D23",
+      "to": "D22",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E055",
+      "from": "D23",
+      "to": "D24",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E056",
+      "from": "D24",
+      "to": "D23",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E057",
+      "from": "D24",
+      "to": "D25",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E058",
+      "from": "D25",
+      "to": "D24",
+      "distance_km": 4.29,
+      "time_min": 13.4,
+      "cost_yuan": 14.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E059",
+      "from": "D25",
+      "to": "W01",
+      "distance_km": 19.7,
+      "time_min": 47.3,
+      "cost_yuan": 54.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E060",
+      "from": "W01",
+      "to": "D25",
+      "distance_km": 19.7,
+      "time_min": 47.3,
+      "cost_yuan": 54.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E061",
+      "from": "W01",
+      "to": "T02",
+      "distance_km": 13.08,
+      "time_min": 32.8,
+      "cost_yuan": 37.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E062",
+      "from": "T02",
+      "to": "W01",
+      "distance_km": 13.08,
+      "time_min": 32.8,
+      "cost_yuan": 37.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E063",
+      "from": "W02",
+      "to": "T03",
+      "distance_km": 7.14,
+      "time_min": 19.7,
+      "cost_yuan": 21.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E064",
+      "from": "T03",
+      "to": "W02",
+      "distance_km": 7.14,
+      "time_min": 19.7,
+      "cost_yuan": 21.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E065",
+      "from": "T01",
+      "to": "D01",
+      "distance_km": 3.84,
+      "time_min": 12.4,
+      "cost_yuan": 13.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E066",
+      "from": "D01",
+      "to": "T01",
+      "distance_km": 3.84,
+      "time_min": 12.4,
+      "cost_yuan": 13.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E067",
+      "from": "T02",
+      "to": "D02",
+      "distance_km": 6.52,
+      "time_min": 18.3,
+      "cost_yuan": 20.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E068",
+      "from": "D02",
+      "to": "T02",
+      "distance_km": 6.52,
+      "time_min": 18.3,
+      "cost_yuan": 20.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E069",
+      "from": "T03",
+      "to": "D03",
+      "distance_km": 8.23,
+      "time_min": 22.1,
+      "cost_yuan": 24.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E070",
+      "from": "D03",
+      "to": "T03",
+      "distance_km": 8.23,
+      "time_min": 22.1,
+      "cost_yuan": 24.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E071",
+      "from": "D01",
+      "to": "D04",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E072",
+      "from": "D04",
+      "to": "D01",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E073",
+      "from": "D02",
+      "to": "D05",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E074",
+      "from": "D05",
+      "to": "D02",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E075",
+      "from": "D03",
+      "to": "D06",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E076",
+      "from": "D06",
+      "to": "D03",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E077",
+      "from": "D04",
+      "to": "D07",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E078",
+      "from": "D07",
+      "to": "D04",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E079",
+      "from": "D05",
+      "to": "D08",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E080",
+      "from": "D08",
+      "to": "D05",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E081",
+      "from": "D06",
+      "to": "D09",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E082",
+      "from": "D09",
+      "to": "D06",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E083",
+      "from": "D07",
+      "to": "D10",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E084",
+      "from": "D10",
+      "to": "D07",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E085",
+      "from": "D08",
+      "to": "D11",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E086",
+      "from": "D11",
+      "to": "D08",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E087",
+      "from": "D09",
+      "to": "D12",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E088",
+      "from": "D12",
+      "to": "D09",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E089",
+      "from": "D10",
+      "to": "D13",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E090",
+      "from": "D13",
+      "to": "D10",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E091",
+      "from": "D11",
+      "to": "D14",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E092",
+      "from": "D14",
+      "to": "D11",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E093",
+      "from": "D12",
+      "to": "D15",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E094",
+      "from": "D15",
+      "to": "D12",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E095",
+      "from": "D13",
+      "to": "D16",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E096",
+      "from": "D16",
+      "to": "D13",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E097",
+      "from": "D14",
+      "to": "D17",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E098",
+      "from": "D17",
+      "to": "D14",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E099",
+      "from": "D15",
+      "to": "D18",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E100",
+      "from": "D18",
+      "to": "D15",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E101",
+      "from": "D16",
+      "to": "D19",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E102",
+      "from": "D19",
+      "to": "D16",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E103",
+      "from": "D17",
+      "to": "D20",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E104",
+      "from": "D20",
+      "to": "D17",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E105",
+      "from": "D18",
+      "to": "D21",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E106",
+      "from": "D21",
+      "to": "D18",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E107",
+      "from": "D19",
+      "to": "D22",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E108",
+      "from": "D22",
+      "to": "D19",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E109",
+      "from": "D20",
+      "to": "D23",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E110",
+      "from": "D23",
+      "to": "D20",
+      "distance_km": 8.84,
+      "time_min": 23.4,
+      "cost_yuan": 26.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E111",
+      "from": "D21",
+      "to": "D24",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E112",
+      "from": "D24",
+      "to": "D21",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E113",
+      "from": "D22",
+      "to": "D25",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E114",
+      "from": "D25",
+      "to": "D22",
+      "distance_km": 12.86,
+      "time_min": 32.3,
+      "cost_yuan": 36.4,
+      "status": "畅通"
+    },
+    {
+      "id": "E115",
+      "from": "D23",
+      "to": "W01",
+      "distance_km": 11.77,
+      "time_min": 29.9,
+      "cost_yuan": 33.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E116",
+      "from": "W01",
+      "to": "D23",
+      "distance_km": 11.77,
+      "time_min": 29.9,
+      "cost_yuan": 33.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E117",
+      "from": "D24",
+      "to": "W02",
+      "distance_km": 9.6,
+      "time_min": 25.1,
+      "cost_yuan": 28.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E118",
+      "from": "W02",
+      "to": "D24",
+      "distance_km": 9.6,
+      "time_min": 25.1,
+      "cost_yuan": 28.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E119",
+      "from": "D25",
+      "to": "T01",
+      "distance_km": 18.52,
+      "time_min": 44.7,
+      "cost_yuan": 51.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E120",
+      "from": "T01",
+      "to": "D25",
+      "distance_km": 18.52,
+      "time_min": 44.7,
+      "cost_yuan": 51.2,
+      "status": "畅通"
+    },
+    {
+      "id": "E121",
+      "from": "W01",
+      "to": "D01",
+      "distance_km": 3.33,
+      "time_min": 11.3,
+      "cost_yuan": 11.7,
+      "status": "畅通"
+    },
+    {
+      "id": "E122",
+      "from": "D01",
+      "to": "W01",
+      "distance_km": 3.33,
+      "time_min": 11.3,
+      "cost_yuan": 11.7,
+      "status": "畅通"
+    },
+    {
+      "id": "E123",
+      "from": "W02",
+      "to": "D02",
+      "distance_km": 16.53,
+      "time_min": 40.4,
+      "cost_yuan": 46.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E124",
+      "from": "D02",
+      "to": "W02",
+      "distance_km": 16.53,
+      "time_min": 40.4,
+      "cost_yuan": 46.0,
+      "status": "畅通"
+    },
+    {
+      "id": "E125",
+      "from": "T01",
+      "to": "D03",
+      "distance_km": 6.65,
+      "time_min": 18.6,
+      "cost_yuan": 20.3,
+      "status": "畅通"
+    },
+    {
+      "id": "E126",
+      "from": "D03",
+      "to": "T01",
+      "distance_km": 6.65,
+      "time_min": 18.6,
+      "cost_yuan": 20.3,
+      "status": "畅通"
+    },
+    {
+      "id": "E127",
+      "from": "T02",
+      "to": "D04",
+      "distance_km": 5.27,
+      "time_min": 15.6,
+      "cost_yuan": 16.7,
+      "status": "畅通"
+    },
+    {
+      "id": "E128",
+      "from": "D04",
+      "to": "T02",
+      "distance_km": 5.27,
+      "time_min": 15.6,
+      "cost_yuan": 16.7,
+      "status": "畅通"
+    },
+    {
+      "id": "E129",
+      "from": "T03",
+      "to": "D05",
+      "distance_km": 2.98,
+      "time_min": 10.6,
+      "cost_yuan": 10.7,
+      "status": "畅通"
+    },
+    {
+      "id": "E130",
+      "from": "D05",
+      "to": "T03",
+      "distance_km": 2.98,
+      "time_min": 10.6,
+      "cost_yuan": 10.7,
+      "status": "畅通"
+    },
+    {
+      "id": "E131",
+      "from": "D01",
+      "to": "D06",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E132",
+      "from": "D06",
+      "to": "D01",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E133",
+      "from": "D02",
+      "to": "D07",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E134",
+      "from": "D07",
+      "to": "D02",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E135",
+      "from": "D03",
+      "to": "D08",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E136",
+      "from": "D08",
+      "to": "D03",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E137",
+      "from": "D04",
+      "to": "D09",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E138",
+      "from": "D09",
+      "to": "D04",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E139",
+      "from": "D05",
+      "to": "D10",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E140",
+      "from": "D10",
+      "to": "D05",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E141",
+      "from": "D06",
+      "to": "D11",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E142",
+      "from": "D11",
+      "to": "D06",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E143",
+      "from": "D07",
+      "to": "D12",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E144",
+      "from": "D12",
+      "to": "D07",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E145",
+      "from": "D08",
+      "to": "D13",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E146",
+      "from": "D13",
+      "to": "D08",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E147",
+      "from": "D09",
+      "to": "D14",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E148",
+      "from": "D14",
+      "to": "D09",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E149",
+      "from": "D10",
+      "to": "D15",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E150",
+      "from": "D15",
+      "to": "D10",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E151",
+      "from": "D11",
+      "to": "D16",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E152",
+      "from": "D16",
+      "to": "D11",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E153",
+      "from": "D12",
+      "to": "D17",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E154",
+      "from": "D17",
+      "to": "D12",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E155",
+      "from": "D13",
+      "to": "D18",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E156",
+      "from": "D18",
+      "to": "D13",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E157",
+      "from": "D14",
+      "to": "D19",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E158",
+      "from": "D19",
+      "to": "D14",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E159",
+      "from": "D15",
+      "to": "D20",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E160",
+      "from": "D20",
+      "to": "D15",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E161",
+      "from": "D16",
+      "to": "D21",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E162",
+      "from": "D21",
+      "to": "D16",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E163",
+      "from": "D17",
+      "to": "D22",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E164",
+      "from": "D22",
+      "to": "D17",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E165",
+      "from": "D18",
+      "to": "D23",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E166",
+      "from": "D23",
+      "to": "D18",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E167",
+      "from": "D19",
+      "to": "D24",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E168",
+      "from": "D24",
+      "to": "D19",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E169",
+      "from": "D20",
+      "to": "D25",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E170",
+      "from": "D25",
+      "to": "D20",
+      "distance_km": 2.14,
+      "time_min": 8.7,
+      "cost_yuan": 8.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E171",
+      "from": "D21",
+      "to": "W01",
+      "distance_km": 5.97,
+      "time_min": 17.1,
+      "cost_yuan": 18.5,
+      "status": "畅通"
+    },
+    {
+      "id": "E172",
+      "from": "W01",
+      "to": "D21",
+      "distance_km": 5.97,
+      "time_min": 17.1,
+      "cost_yuan": 18.5,
+      "status": "畅通"
+    },
+    {
+      "id": "E173",
+      "from": "D22",
+      "to": "W02",
+      "distance_km": 17.26,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E174",
+      "from": "W02",
+      "to": "D22",
+      "distance_km": 17.26,
+      "time_min": 42.0,
+      "cost_yuan": 47.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E175",
+      "from": "D23",
+      "to": "T01",
+      "distance_km": 12.91,
+      "time_min": 32.4,
+      "cost_yuan": 36.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E176",
+      "from": "T01",
+      "to": "D23",
+      "distance_km": 12.91,
+      "time_min": 32.4,
+      "cost_yuan": 36.6,
+      "status": "畅通"
+    },
+    {
+      "id": "E177",
+      "from": "D24",
+      "to": "T02",
+      "distance_km": 13.03,
+      "time_min": 32.7,
+      "cost_yuan": 36.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E178",
+      "from": "T02",
+      "to": "D24",
+      "distance_km": 13.03,
+      "time_min": 32.7,
+      "cost_yuan": 36.9,
+      "status": "畅通"
+    },
+    {
+      "id": "E179",
+      "from": "D25",
+      "to": "T03",
+      "distance_km": 11.46,
+      "time_min": 29.2,
+      "cost_yuan": 32.8,
+      "status": "畅通"
+    },
+    {
+      "id": "E180",
+      "from": "T03",
+      "to": "D25",
+      "distance_km": 11.46,
+      "time_min": 29.2,
+      "cost_yuan": 32.8,
+      "status": "畅通"
+    }
+  ],
+  "orders": [
+    {
+      "id": "O001",
+      "destination": "D01",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O002",
+      "destination": "D02",
+      "quantity": 2,
+      "window_start": "10:00",
+      "window_end": "12:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O003",
+      "destination": "D03",
+      "quantity": 3,
+      "window_start": "13:00",
+      "window_end": "15:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O004",
+      "destination": "D04",
+      "quantity": 4,
+      "window_start": "14:00",
+      "window_end": "16:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O005",
+      "destination": "D05",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O006",
+      "destination": "D06",
+      "quantity": 2,
+      "window_start": "10:00",
+      "window_end": "12:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O007",
+      "destination": "D07",
+      "quantity": 3,
+      "window_start": "13:00",
+      "window_end": "15:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O008",
+      "destination": "D08",
+      "quantity": 4,
+      "window_start": "14:00",
+      "window_end": "16:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O009",
+      "destination": "D09",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O010",
+      "destination": "D10",
+      "quantity": 2,
+      "window_start": "10:00",
+      "window_end": "12:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O011",
+      "destination": "D11",
+      "quantity": 3,
+      "window_start": "13:00",
+      "window_end": "15:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O012",
+      "destination": "D12",
+      "quantity": 4,
+      "window_start": "14:00",
+      "window_end": "16:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O013",
+      "destination": "D13",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O014",
+      "destination": "D14",
+      "quantity": 2,
+      "window_start": "10:00",
+      "window_end": "12:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O015",
+      "destination": "D15",
+      "quantity": 3,
+      "window_start": "13:00",
+      "window_end": "15:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O016",
+      "destination": "D16",
+      "quantity": 4,
+      "window_start": "14:00",
+      "window_end": "16:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O017",
+      "destination": "D17",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O018",
+      "destination": "D18",
+      "quantity": 2,
+      "window_start": "10:00",
+      "window_end": "12:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O019",
+      "destination": "D19",
+      "quantity": 3,
+      "window_start": "13:00",
+      "window_end": "15:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O020",
+      "destination": "D20",
+      "quantity": 4,
+      "window_start": "14:00",
+      "window_end": "16:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O021",
+      "destination": "D21",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O022",
+      "destination": "D22",
+      "quantity": 2,
+      "window_start": "10:00",
+      "window_end": "12:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O023",
+      "destination": "D23",
+      "quantity": 3,
+      "window_start": "13:00",
+      "window_end": "15:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O024",
+      "destination": "D24",
+      "quantity": 4,
+      "window_start": "14:00",
+      "window_end": "16:00",
+      "priority": "normal"
+    },
+    {
+      "id": "O025",
+      "destination": "D25",
+      "quantity": 1,
+      "window_start": "09:00",
+      "window_end": "11:00",
+      "priority": "normal"
+    }
+  ]
+}
