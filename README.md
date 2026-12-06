@@ -2,6 +2,20 @@
 
 用教学合成的仓库、中转站、配送点和订单演示 Dijkstra 最短路、配送时间窗和拥堵重规划。使用 Python 3.10 或更新版本。
 
+## 系统截图
+
+**配送路网**
+
+![配送路网](docs/screenshots/network.jpg)
+
+**距离优先路径**
+
+![距离优先路径](docs/screenshots/route.jpg)
+
+**拥堵与紧急订单重规划**
+
+![拥堵与紧急订单重规划](docs/screenshots/replan.jpg)
+
 ## 运行
 
 ~~~powershell

@@ -256,7 +256,7 @@ class DeliveryApp:
         for e in self.planner.graph.edges.values():
             a=self.planner.graph.nodes[e.source]; b=self.planner.graph.nodes[e.target]
             color="#e03131" if (e.source,e.target) in route_edges else ("#f59f00" if e.status=="拥堵" else "#adb5bd")
-            self.canvas.create_line(a.x,b.x,arrow=tk.LAST,fill=color,width=3 if (e.source,e.target) in route_edges else 1)
+            self.canvas.create_line(a.x,a.y,b.x,b.y,arrow=tk.LAST,fill=color,width=3 if (e.source,e.target) in route_edges else 1)
         for n in self.planner.graph.nodes.values():
             color=self.COLORS[n.type]; r=10 if n.type=="delivery" else 15
             self.canvas.create_oval(n.x-r,n.y-r,n.x+r,n.y+r,fill=color,outline="white",width=2)
